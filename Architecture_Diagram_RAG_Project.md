@@ -98,7 +98,3 @@
 - **Vector Store (FAISS):** Stores vectors and retrieves the most relevant chunks.
 - **Context Builder:** Combines retrieved chunks into a structured context.
 - **LLM Generator:** Generates the final answer using the provided context.
-
----
-
-This architecture shows how retrieval and generation are combined to provide accurate answers based on company documents.

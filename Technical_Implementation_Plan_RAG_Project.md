@@ -127,7 +127,3 @@ The expected result is that the RAG system will provide more accurate and reliab
 ## 12. Final Demo
 A simple demo will be provided using a Jupyter Notebook or command-line interface.
 The demo will allow users to ask questions and see the generated answers with sources.
-
----
-
-This technical implementation plan describes the complete steps required to build and evaluate the proposed RAG-based question answering system.
