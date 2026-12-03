@@ -1,8 +1,7 @@
 
 # Big Data Capstone Project – RAG Question Answering System
 
-**Student Name:** Abdullah HAG HAMIDO  
-**Student ID:** 023140465F  
+**Student Name:** Abdullah HAG HAMIDO   
 **Course:** Big Data  
 
 ---
